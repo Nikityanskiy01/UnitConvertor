@@ -1,0 +1,14 @@
+C:\Users\SystemX\Desktop\UnitConverter\bin\Debug\net9.0-windows\UnitConverterConsole.exe
+C:\Users\SystemX\Desktop\UnitConverter\bin\Debug\net9.0-windows\UnitConverterConsole.deps.json
+C:\Users\SystemX\Desktop\UnitConverter\bin\Debug\net9.0-windows\UnitConverterConsole.runtimeconfig.json
+C:\Users\SystemX\Desktop\UnitConverter\bin\Debug\net9.0-windows\UnitConverterConsole.dll
+C:\Users\SystemX\Desktop\UnitConverter\bin\Debug\net9.0-windows\UnitConverterConsole.pdb
+C:\Users\SystemX\Desktop\UnitConverter\obj\Debug\net9.0-windows\UnitConverterConsole.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\SystemX\Desktop\UnitConverter\obj\Debug\net9.0-windows\UnitConverterConsole.AssemblyInfoInputs.cache
+C:\Users\SystemX\Desktop\UnitConverter\obj\Debug\net9.0-windows\UnitConverterConsole.AssemblyInfo.cs
+C:\Users\SystemX\Desktop\UnitConverter\obj\Debug\net9.0-windows\UnitConverterConsole.csproj.CoreCompileInputs.cache
+C:\Users\SystemX\Desktop\UnitConverter\obj\Debug\net9.0-windows\UnitConverterConsole.dll
+C:\Users\SystemX\Desktop\UnitConverter\obj\Debug\net9.0-windows\refint\UnitConverterConsole.dll
+C:\Users\SystemX\Desktop\UnitConverter\obj\Debug\net9.0-windows\UnitConverterConsole.pdb
+C:\Users\SystemX\Desktop\UnitConverter\obj\Debug\net9.0-windows\UnitConverterConsole.genruntimeconfig.cache
+C:\Users\SystemX\Desktop\UnitConverter\obj\Debug\net9.0-windows\ref\UnitConverterConsole.dll
